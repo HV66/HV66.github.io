@@ -3,9 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Harsha Vardhan Mitta - Application Developer at IBM specializing in AEM, AI/ML, and Quantum Computing">
+    <meta name="description" content="Harsha Vardhan Mitta — IBM application developer, IEEE-published quantum computing researcher, Qiskit and agentic AI projects.">
     <meta name="author" content="Harsha Vardhan Mitta">
-    <title>Harsha Vardhan Mitta | Application Developer @ IBM</title>
+    <title>Harsha Vardhan Mitta | Quantum Computing · Software Engineering · AI</title>
+    <link rel="canonical" href="https://hv66.github.io/">
+    <meta property="og:title" content="Harsha Vardhan Mitta | Software Engineer &amp; Quantum Computing Researcher">
+    <meta property="og:description" content="Explore Qiskit experiments, IEEE research, agentic AI projects and enterprise software experience.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hv66.github.io/">
+    <meta name="theme-color" content="#070d1a">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -220,16 +226,105 @@
             .stats-row{grid-template-columns:repeat(2,1fr)}
             nav{padding:1rem 1.5rem}
         }
+
+        /* Portfolio refresh: responsive, keyboard accessible, evidence-led */
+        :root{--text3:#8297b3;--border:rgba(148,183,213,.2);--bg:#08111f;--bg2:#101e30;--bg3:#17283c;--cyan:#5cddf5;--cyan2:#8aebfc;--cyan3:rgba(92,221,245,.10)}
+        body{font-family:Arial,Helvetica,sans-serif;cursor:auto;background:radial-gradient(ellipse at 85% 12%,rgba(30,84,128,.15),transparent 33%),var(--bg)}
+        h1,h2,h3,.proj-title,.exp-role,.nav-logo{font-family:'Syne',Arial,sans-serif}
+        #cursor,#cursor-ring,.section-num{display:none}
+        .skip-link{position:fixed;top:0;left:1rem;padding:.8rem 1rem;background:var(--cyan);color:var(--bg);z-index:1200;transform:translateY(-120%)}
+        .skip-link:focus{transform:translateY(0)}
+        a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
+        [hidden]{display:none!important}
+        html{scroll-padding-top:94px}
+        .nav-logo{text-decoration:none}
+        .hamburger{background:none;border:0;padding:.65rem;line-height:1}
+        nav{padding:.9rem clamp(1rem,4vw,3rem);gap:1.5rem}
+        .nav-links{gap:clamp(.7rem,2vw,1.8rem)}
+        .nav-links a{font-size:.8rem}
+        #hero{padding:110px clamp(1.5rem,5vw,5rem) 64px;min-height:min(920px,100svh);position:relative}
+        #particles-canvas{opacity:.6;pointer-events:none}
+        .hero-layout{width:100%;max-width:1180px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(290px,.85fr);gap:clamp(2rem,5vw,5rem);align-items:center;position:relative;z-index:2}
+        .hero-content{text-align:left;padding:0;max-width:760px}
+        .hero-tag{letter-spacing:.05em;text-transform:none;font-size:.8rem;display:inline-flex;align-items:center;gap:.6rem;background:#10263b}
+        .availability-dot{width:8px;height:8px;background:var(--cyan);border-radius:50%;box-shadow:0 0 12px var(--cyan)}
+        .hero-content h1{font-size:clamp(2.8rem,6vw,5.7rem);line-height:1.03;margin-bottom:1.45rem}
+        .hero-lead{font-size:clamp(1.05rem,2vw,1.36rem);color:var(--text2);line-height:1.8;margin-bottom:2rem;max-width:650px}
+        .hero-lead strong{color:var(--text)}
+        .hero-buttons{justify-content:flex-start;gap:.85rem}
+        .btn{font-family:Arial,Helvetica,sans-serif;font-weight:700;padding:.85rem 1.3rem;font-size:.94rem;min-height:44px;justify-content:center}
+        .hero-socials{display:flex;gap:1.3rem;margin-top:1.6rem;flex-wrap:wrap}
+        .hero-socials a{color:var(--text2);font-size:.94rem;text-decoration:none;border-bottom:1px solid var(--border)}
+        .hero-socials a:hover{color:var(--cyan)}
+        .hero-feature{border:1px solid var(--border);background:rgba(16,30,48,.9);border-radius:18px;padding:1.25rem;box-shadow:0 20px 65px rgba(0,0,0,.25)}
+        .feature-label{font-size:.78rem;font-weight:bold;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);padding:.8rem .65rem 1.15rem}
+        .feature-item{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:.8rem;padding:1.2rem .65rem;text-decoration:none;color:var(--text);border-top:1px solid var(--border)}
+        .feature-icon{display:grid;place-items:center;border:1px solid var(--border);border-radius:10px;aspect-ratio:1;background:var(--bg3);color:var(--cyan);font-family:'JetBrains Mono',monospace;font-weight:700}
+        .feature-item strong{display:block;font-size:1rem;line-height:1.4}
+        .feature-item small{display:block;color:var(--text2);font-size:.8rem;line-height:1.5;margin-top:.35rem}
+        .feature-item>span:last-child{color:var(--cyan)}
+        .feature-item:hover strong{color:var(--cyan)}
+        .section-wrap{padding:5rem clamp(1.4rem,4vw,3rem);max-width:1250px}
+        .section-head{margin-bottom:2rem}
+        .section-title{font-size:clamp(1.8rem,3vw,2.6rem);font-weight:800}
+        .profile-photo::after{animation:none}
+        .about-grid{grid-template-columns:190px minmax(0,1fr);gap:3rem}
+        .profile-photo{width:180px;height:180px}
+        .about-bio{font-size:1.03rem;margin-bottom:1rem}
+        .stat-num{font-size:clamp(1.45rem,3vw,2rem)}
+        .stat-label{font-size:.73rem;line-height:1.4;color:var(--text2)}
+        .projects-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+        .project-card{padding:1.5rem;overflow-wrap:anywhere}
+        .project-card:hover{transform:translateY(-3px)}
+        .feature-project{grid-column:1/-1;background:linear-gradient(120deg,rgba(92,221,245,.1),transparent 62%),var(--bg2);border-color:#3c7b9b}
+        .proj-badge{align-self:flex-start;max-width:100%;line-height:1.5}
+        .proj-date{flex-shrink:0}
+        .project-filters{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.4rem}
+        .filter-button{font:inherit;font-size:.9rem;background:var(--bg2);border:1px solid var(--border);color:var(--text2);padding:.68rem 1rem;border-radius:8px;cursor:pointer}
+        .filter-button.active{background:var(--cyan);border-color:var(--cyan);color:var(--bg);font-weight:700}
+        .project-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin:1rem 0 1.4rem}
+        .project-metrics>div{padding:1rem;background:rgba(8,17,31,.7);border:1px solid var(--border);border-radius:10px}
+        .project-metrics strong{display:block;color:var(--cyan);font-size:1.6rem;font-family:'JetBrains Mono',monospace}
+        .project-metrics small{font-size:.8rem;color:var(--text2)}
+        .section-intro{color:var(--text2);margin:1.4rem 0 1rem;max-width:900px}
+        .credential-summary{display:flex;gap:2rem;align-items:center;flex-wrap:wrap;padding:1.35rem 1.5rem;border:1px solid var(--border);border-radius:14px;background:var(--bg2)}
+        .credential-summary>div{min-width:110px;display:flex;flex-direction:column;gap:.1rem}
+        .credential-summary strong{font-family:'JetBrains Mono',monospace;color:var(--cyan);font-size:1.8rem}
+        .credential-summary span{color:var(--text2);font-size:.85rem}
+        .credential-summary>a{margin-left:auto}
+        .credential-section{margin:2.2rem 0}
+        .credential-section h3{font-size:1.13rem;margin-bottom:1rem;color:var(--text)}
+        .credential-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+        .credential-card{min-width:0;display:grid;grid-template-columns:64px minmax(0,1fr);align-items:start;gap:.95rem;background:var(--bg2);padding:1rem;border:1px solid var(--border);border-radius:12px}
+        .credential-card img,.credential-placeholder{width:64px;height:64px;object-fit:contain;border-radius:5px;background:#f7f9fc}
+        .credential-placeholder{display:grid;place-items:center;color:#1264a8;font-family:'JetBrains Mono',monospace;font-weight:700;font-size:1rem}
+        .credential-body{min-width:0}
+        .credential-body h4{font-size:.94rem;line-height:1.45;color:var(--text);overflow-wrap:anywhere}
+        .credential-body p{color:var(--text2);font-size:.78rem;margin:.45rem 0}
+        .credential-body a{color:var(--cyan);font-size:.79rem;font-weight:700;text-underline-offset:3px}
+        .credential-note{color:var(--text2);font-size:.78rem;line-height:1.45}
+        .credential-details{margin:1rem 0;border:1px solid var(--border);background:var(--bg2);border-radius:12px;padding:1rem 1.25rem}
+        .credential-details summary{cursor:pointer;font-weight:700;color:var(--text);padding:.35rem 0}
+        .credential-details summary span{color:var(--cyan);font-size:.82rem;margin-left:.5rem}
+        .credential-details .credential-grid{margin-top:1.2rem}
+        .learning-list{padding:1rem 1.3rem;color:var(--text2)}
+        .learning-list li{margin-bottom:.4rem}
+        .contact-link,.contact-link-text,.pub-meta-item{overflow-wrap:anywhere;min-width:0}
+        .form-group label{color:var(--text2)}
+        #scroll-top:not(.show){visibility:hidden;pointer-events:none}
+        @media(max-width:1050px){.credential-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-layout{gap:2rem}.nav-links{gap:.8rem}}
+        @media(max-width:968px){.hero-layout{grid-template-columns:1fr;gap:2rem}.hero-content{text-align:left}.hero-feature{max-width:650px}.about-grid{grid-template-columns:1fr;gap:1.5rem;text-align:left}.profile-photo{margin:0}.projects-grid{grid-template-columns:1fr}.nav-links{top:66px;max-width:100vw;width:min(310px,100vw);right:-100%;height:calc(100dvh - 66px);overflow-y:auto}.nav-links.active{right:0}.credential-summary>a{margin-left:0}.section-wrap{padding:3.8rem 1.5rem}}
+        @media(max-width:600px){#hero{padding:95px 1.25rem 44px;min-height:auto}.hero-feature{padding:.8rem}.hero-content h1{font-size:clamp(2.5rem,11vw,3.8rem)}.hero-tag{font-size:.7rem;padding:.4rem .7rem}.hero-buttons>a{flex:1 1 150px}.credential-grid{grid-template-columns:1fr}.credential-card{grid-template-columns:56px minmax(0,1fr)}.credential-card img,.credential-placeholder{width:56px;height:56px}.credential-summary{gap:1rem;padding:1.1rem}.credential-summary>div{min-width:95px}.project-metrics{grid-template-columns:1fr}.project-metrics>div{display:flex;align-items:center;gap:1rem}.section-wrap{padding:3rem 1.1rem}.skill-cat,.exp-card,.pub-card,.contact-form-box,.leadership-card{padding:1.2rem}.skills-grid{grid-template-columns:minmax(0,1fr)}.project-card{padding:1.15rem}.proj-top{gap:.6rem}.stat-card{padding:1rem .65rem}.contact-link{padding:.9rem}.edu-timeline{padding-left:1.7rem}.edu-item::before{left:-1.7rem}.edu-timeline::before{left:5px}}
+        @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.project-card:hover,.stat-card:hover,.btn:hover{transform:none}}
+
     </style>
 </head>
 <body>
-
-<div id="cursor"></div>
-<div id="cursor-ring"></div>
+<a class="skip-link" href="#main-content">Skip to content</a>
 
 <!-- NAV -->
-<nav id="navbar">
-    <div class="nav-logo">&lt;HVM /&gt;</div>
+<nav id="navbar" aria-label="Main navigation">
+    <a class="nav-logo" href="#hero" aria-label="Harsha Vardhan Mitta — home">&lt;HVM /&gt;</a>
     <ul class="nav-links" id="navLinks">
         <li><a href="#about">About</a></li>
         <li><a href="#experience">Experience</a></li>
@@ -240,77 +335,70 @@
         <li><a href="#education">Education</a></li>
         <li><a href="#contact">Contact</a></li>
     </ul>
-    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    <button type="button" class="hamburger" id="hamburger" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation"><span></span><span></span><span></span></button>
 </nav>
 
+<main id="main-content">
 <!-- HERO -->
-<section id="hero">
-    <canvas id="particles-canvas"></canvas>
-    <div class="hero-content">
-        <div class="hero-tag">📍 Bangalore, India · IBM</div>
-        <h1>Harsha Vardhan Mitta</h1>
-        <div class="typewriter"><span id="typewriter"></span></div>
-        <div class="hero-buttons">
-            <a href="#projects" class="btn btn-primary">View My Work ↓</a>
-            <a href="./resume.pdf" class="btn btn-secondary" download>Download Resume ↗</a>
+<section id="hero" aria-labelledby="hero-title">
+    <canvas id="particles-canvas" aria-hidden="true"></canvas>
+    <div class="hero-layout">
+        <div class="hero-content">
+            <p class="hero-tag"><span class="availability-dot"></span> Application Developer · IBM · Bengaluru</p>
+            <h1 id="hero-title">Harsha Vardhan<br>Mitta</h1>
+            <p class="hero-lead">Software engineer building at the intersection of <strong>quantum computing</strong>, <strong>agentic AI</strong> and enterprise technology.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">Explore my work <span aria-hidden="true">→</span></a>
+                <a href="./resume.pdf" class="btn btn-secondary" download>Download résumé <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="hero-socials"><a href="https://github.com/HV66" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/harsha-vardhan-mitta/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.credly.com/users/6f8ae1ff-9ea5-4db0-95cc-854ec5345c2c" target="_blank" rel="noopener noreferrer">Credly</a></div>
         </div>
+        <aside class="hero-feature">
+            <div class="feature-label">Research &amp; engineering</div>
+            <a class="feature-item" href="#qaoa-project"><span class="feature-icon" aria-hidden="true">Q</span><span><strong>Quantum portfolio optimization</strong><small>Qiskit · QAOA · IBM Quantum hardware</small></span><span aria-hidden="true">↗</span></a>
+            <a class="feature-item" href="#publications"><span class="feature-icon" aria-hidden="true">P</span><span><strong>IEEE-published research</strong><small>Quantum rotational entropy · CINE 2026</small></span><span aria-hidden="true">↗</span></a>
+            <a class="feature-item" href="#quantum-safe-project"><span class="feature-icon" aria-hidden="true">AI</span><span><strong>Quantum-Safe Discovery Copilot</strong><small>Multi-agent RAG · Human approval</small></span><span aria-hidden="true">↗</span></a>
+        </aside>
     </div>
 </section>
 
 <!-- ABOUT -->
-<div class="section-wrap fade-in" id="about">
-    <div class="section-head">
-        <span class="section-num">01.</span>
-        <h2 class="section-title">About Me</h2>
-        <div class="section-line"></div>
-    </div>
+<div class="section-wrap" id="about">
+    <div class="section-head"><h2 class="section-title">About me</h2><div class="section-line"></div></div>
     <div class="about-grid">
-        <div class="profile-photo">HVM</div>
+        <div class="profile-photo" aria-label="HVM initials">HVM</div>
         <div>
-            <p class="about-bio">
-                I'm an <span>Application Developer at IBM</span> working on the Technical Specialists track, with a focus on <span>Adobe Experience Manager (AEM)</span> and Java/Web Technologies. My passion lies at the intersection of enterprise content platforms, <span>Generative AI</span>, and <span>Quantum Computing</span>.<br><br>
-                A 2025 B.Tech ECE (Cyber Physical Systems) graduate from SASTRA Deemed University, I've independently built an AI-powered code generator for AEM using LLM orchestration, RAG pipelines, and Figma-to-Code automation — all during bench time. I'm equally comfortable deep-diving into quantum circuits or shipping production OSGi microservices. I'm also a published IEEE researcher in Quantum Cryptography.
-            </p>
+            <p class="about-bio">I am an <span>Application Developer at IBM</span> on the Technical Specialists track, working with Adobe Experience Manager, Java, web technologies and software quality. I graduated from SASTRA Deemed University in 2025 with a B.Tech in ECE (Cyber Physical Systems).</p>
+            <p class="about-bio">My work beyond enterprise development focuses on <span>Qiskit and quantum algorithms</span>, quantum-safe security, and practical agentic AI. I enjoy building reproducible experiments and software that translates research ideas into usable tools.</p>
             <div class="stats-row">
-                <div class="stat-card"><div class="stat-num">9+</div><div class="stat-label">Months at IBM</div></div>
-                <div class="stat-card"><div class="stat-num">8</div><div class="stat-label">Projects</div></div>
-                <div class="stat-card"><div class="stat-num">15+</div><div class="stat-label">Certifications</div></div>
-                <div class="stat-card"><div class="stat-num">1</div><div class="stat-label">IEEE Publication</div></div>
+                <div class="stat-card"><div class="stat-num">2025</div><div class="stat-label">Joined IBM</div></div>
+                <div class="stat-card"><div class="stat-num">26</div><div class="stat-label">Credly badges</div></div>
+                <div class="stat-card"><div class="stat-num">2</div><div class="stat-label">Quantum hardware jobs</div></div>
+                <div class="stat-card"><div class="stat-num">1</div><div class="stat-label">IEEE publication</div></div>
             </div>
         </div>
     </div>
 </div>
 
 <!-- EXPERIENCE -->
-<div class="section-wrap fade-in" id="experience">
-    <div class="section-head">
-        <span class="section-num">02.</span>
-        <h2 class="section-title">Experience</h2>
-        <div class="section-line"></div>
-    </div>
+<div class="section-wrap" id="experience">
+    <div class="section-head"><h2 class="section-title">Experience</h2><div class="section-line"></div></div>
     <div class="exp-card">
-        <div class="exp-top">
-            <div>
-                <div class="exp-role">Application Developer</div>
-                <div class="exp-company">IBM · Technical Specialists Track · Bangalore, India</div>
-            </div>
-            <div class="exp-date">Nov 2025 – Present</div>
-        </div>
+        <div class="exp-top"><div><div class="exp-role">Application Developer</div><div class="exp-company">IBM · Technical Specialists Track · Bengaluru, India</div></div><div class="exp-date">Nov 2025 – Present</div></div>
         <ul class="exp-list">
-            <li>Translate IT requirements into functional and technical designs, models, components, code, unit tests, and documentation as part of the Technical Specialists team.</li>
-            <li>Develop and maintain enterprise solutions using <strong>Adobe Experience Manager (AEM)</strong> and Java & Web Technologies — including Sling Models, HTL, OSGi services, servlets, editable templates, and client libraries.</li>
-            <li><strong>AI Generator for AEM (Bench Project):</strong> Designed and built an end-to-end AI-powered code generation tool using <strong>Groq llama-3.3-70b-versatile</strong> — automating creation of AEM components (HTL, dialog XML, Sling Models, clientlibs), OSGi services/servlets/schedulers, workflow models, and Content Fragment automation via a multi-task orchestration engine.</li>
-            <li><strong>Figma-to-Code Pipeline:</strong> Implemented a Figma integration that parses design URLs, fetches and analyses design trees via the Figma REST API, exports frame PNGs for vision-based generation, and routes to single-component or full page-level AEM generation — bypassing the LLM step for direct design-to-code conversion.</li>
-            <li>Built <strong>OSGi-based microservices</strong> following AEM best practices; integrated filesystem-based project config persistence and a PackageResolver for dynamic sub-package resolution.</li>
-            <li>Exposed generator capabilities through custom <strong>AEM servlet endpoints with CSRF protection</strong>; developed AEM UI pages for project configuration and generation control.</li>
+            <li>Support enterprise content-management solutions on <strong>Adobe Experience Manager (AEM)</strong>, using Java, Sling Models, HTL, OSGi, servlets and web technologies.</li>
+            <li>Investigate Dynamic Media image issues, validate content rendering and test form functionality as part of the IBM.com project.</li>
+            <li>Write and maintain <strong>JUnit tests</strong> for new classes and existing code to support repository-wide test coverage.</li>
+            <li>Built a self-initiated AI-assisted AEM generation tool, integrating multi-task orchestration, RAG, Figma design inputs and Maven build automation.</li>
+            <li>Participate in internal innovation challenges and knowledge-sharing sessions on coding assistants, agentic workflows and enterprise development.</li>
         </ul>
     </div>
 </div>
 
 <!-- SKILLS -->
-<div class="section-wrap fade-in" id="skills">
+<div class="section-wrap" id="skills">
     <div class="section-head">
-        <span class="section-num">03.</span>
+        
         <h2 class="section-title">Skills & Technologies</h2>
         <div class="section-line"></div>
     </div>
@@ -330,7 +418,7 @@
         <div class="skill-cat">
             <h3>Quantum Computing & Quantum-Safe Security</h3>
             <div class="skill-tags">
-                <span class="skill-tag">Qiskit</span><span class="skill-tag">PennyLane</span><span class="skill-tag">BB84</span><span class="skill-tag">E91</span><span class="skill-tag">QTRNG</span><span class="skill-tag">HQNN</span><span class="skill-tag">Quantum Circuits</span><span class="skill-tag">NEQR</span><span class="skill-tag">Post-Quantum Cryptography (PQC)</span><span class="skill-tag">NIST FIPS 203/204/205</span><span class="skill-tag">Cryptographic Bill of Materials (CBOM)</span>
+                <span class="skill-tag">Qiskit</span><span class="skill-tag">Qiskit Runtime</span><span class="skill-tag">QAOA</span><span class="skill-tag">QUBO / Ising</span><span class="skill-tag">PennyLane</span><span class="skill-tag">BB84</span><span class="skill-tag">E91</span><span class="skill-tag">QTRNG</span><span class="skill-tag">HQNN</span><span class="skill-tag">Quantum Circuits</span><span class="skill-tag">NEQR</span><span class="skill-tag">Post-Quantum Cryptography (PQC)</span><span class="skill-tag">NIST FIPS 203/204/205</span><span class="skill-tag">Cryptographic Bill of Materials (CBOM)</span>
             </div>
         </div>
         <div class="skill-cat">
@@ -348,33 +436,41 @@
         <div class="skill-cat">
             <h3>Tools & Others</h3>
             <div class="skill-tags">
-                <span class="skill-tag">Git</span><span class="skill-tag">REST APIs</span><span class="skill-tag">ThingSpeak</span><span class="skill-tag">Arduino IDE</span><span class="skill-tag">Multithreading</span><span class="skill-tag">OOP</span><span class="skill-tag">C/C++</span><span class="skill-tag">Cryptography</span>
+                <span class="skill-tag">Git / GitHub</span><span class="skill-tag">JUnit</span><span class="skill-tag">pytest</span><span class="skill-tag">Maven</span><span class="skill-tag">AWS Cloud fundamentals</span><span class="skill-tag">REST APIs</span><span class="skill-tag">ThingSpeak</span><span class="skill-tag">Arduino IDE</span><span class="skill-tag">Multithreading</span><span class="skill-tag">OOP</span><span class="skill-tag">C/C++</span><span class="skill-tag">Cryptography</span>
             </div>
         </div>
     </div>
 </div>
 
 <!-- PROJECTS -->
-<div class="section-wrap fade-in" id="projects">
+<div class="section-wrap" id="projects">
     <div class="section-head">
-        <span class="section-num">04.</span>
+        
         <h2 class="section-title">Featured Projects</h2>
         <div class="section-line"></div>
     </div>
+    <div class="project-filters" role="group" aria-label="Filter projects"><button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All projects</button><button class="filter-button" type="button" data-filter="quantum" aria-pressed="false">Quantum</button><button class="filter-button" type="button" data-filter="ai" aria-pressed="false">AI &amp; ML</button><button class="filter-button" type="button" data-filter="engineering" aria-pressed="false">Engineering</button></div>
     <div class="projects-grid">
-
-        <div class="project-card">
+        <article class="project-card feature-project" id="qaoa-project" data-category="quantum engineering">
+            <div class="proj-top"><h3 class="proj-title">Microfinance Loan Portfolio Optimization with QAOA</h3><div class="proj-date">Nov 2026</div></div>
+            <span class="proj-badge">IBM Qiskit Fall Fest · Quantum for Humanity</span>
+            <div class="proj-tech"><span class="tech-pill">Qiskit</span><span class="tech-pill">QAOA</span><span class="tech-pill">QUBO / Ising</span><span class="tech-pill">Runtime SamplerV2</span><span class="tech-pill">pytest</span></div>
+            <div class="project-metrics"><div><strong>12</strong><small>Qubits · 8-loan model</small></div><div><strong>0%</strong><small>Best sampled gap · five test seeds</small></div><div><strong>2</strong><small>Real hardware jobs · 5 loans</small></div></div>
+            <div class="proj-desc"><ul><li>Led a team in a 48-hour hackathon to formulate a synthetic microfinance portfolio-selection problem as a constrained QUBO and solve using QAOA.</li><li>Compared QAOA against exact, greedy, simulated annealing and random baselines; documented feasibility, sampling probability, noise and circuit depth.</li><li>Executed two small-instance jobs on IBM Quantum hardware and documented the limitations. This toy experiment does not demonstrate quantum advantage.</li></ul></div>
+            <a href="https://github.com/HV66/qff26-microfinance-qaoa" class="proj-link" target="_blank" rel="noopener noreferrer">View code &amp; reproducible results →</a>
+        </article>
+        <div class="project-card" id="quantum-safe-project" data-category="quantum ai">
             <div class="proj-top"><div class="proj-title">Quantum-Safe Discovery Copilot (QSA)</div><div class="proj-date">2026</div></div>
             <span class="proj-badge">★ IBM watsonx Challenge — Consulting Track</span>
             <div class="proj-tech"><span class="tech-pill">IBM Agent Studio</span><span class="tech-pill">ICA Context Studio</span><span class="tech-pill">Process Studio</span><span class="tech-pill">IBM Bob</span><span class="tech-pill">RAG</span><span class="tech-pill">Node.js / Express</span><span class="tech-pill">Post-Quantum Cryptography</span></div>
             <div class="proj-desc"><ul>
-                <li>Quantum-Safe Cryptography Discovery & Readiness Assessment Copilot — a 3-agent <strong>Discover → Assess → Report</strong> pipeline scanning codebases for quantum-vulnerable primitives (RSA, ECDSA, DES, MD5, SHA-1) into a <strong>Cryptographic Bill of Materials (CBOM)</strong>, with risk scoring against <strong>NIST PQC (FIPS 203/204/205)</strong> and a mandatory human approval checkpoint</li>
+                <li>Quantum-Safe Cryptography Discovery & Readiness Assessment Copilot — a 3-agent <strong>Discover → Assess → Report</strong> pipeline scanning codebases for cryptographic primitives and legacy algorithms requiring review into a <strong>Cryptographic Bill of Materials (CBOM)</strong>, with risk scoring against <strong>NIST PQC (FIPS 203/204/205)</strong> and a mandatory human approval checkpoint</li>
                 <li>Designed the <strong>JSON-LD ontology schema</strong> and RAG knowledge base in <strong>ICA Context Studio</strong>, and orchestrated the multi-agent YAML pipeline on <strong>IBM Agent Studio</strong> behind a Node.js/Express chat proxy</li>
                 <li>Submitted for the <strong>2026 IBMer watsonx Challenge</strong> (Consulting track) as an enterprise quantum-readiness assessment tool</li>
             </ul></div>
         </div>
 
-        <div class="project-card">
+        <div class="project-card" data-category="ai engineering">
             <div class="proj-top"><div class="proj-title">SpecFlow AI — RFP Solution Generator</div><div class="proj-date">2026</div></div>
             <span class="proj-badge">★ IBM Bobathon 2026 — APAC</span>
             <div class="proj-tech"><span class="tech-pill">IBM Bob IDE</span><span class="tech-pill">ICA Context Studio</span><span class="tech-pill">Agentic App Studio</span><span class="tech-pill">React</span><span class="tech-pill">Node.js</span></div>
@@ -383,48 +479,48 @@
                 <li>Designed the end-to-end solution architecture linking IBM Bob, ICA Context Studio, Agentic App Studio, and a React/Node.js front end into a single agentic workflow</li>
                 <li>Authored the JSON-LD ontology schema ingested into Context Studio — 5 entities, 3 operations, and 4 lifecycle states modeling the RFP-to-proposal process</li>
                 <li>Built a multi-turn chat experience that preserves full session context across proposal iterations, so users can refine requirements or regenerate sections conversationally</li>
-                <li>Built with a 4-member team for IBM's internal Bobathon hackathon, from architecture design through to a working demo</li>
+                <li>Collaborated on the architecture and demo for IBM’s internal Bobathon hackathon</li>
             </ul></div>
         </div>
 
-        <div class="project-card">
+        <div class="project-card" data-category="ai engineering">
             <div class="proj-top"><div class="proj-title">AEM Orchestrated AI Generator</div><div class="proj-date">2025 – 2026</div></div>
             <span class="proj-badge">★ IBM Bench Project</span>
             <div class="proj-tech"><span class="tech-pill">Java / OSGi</span><span class="tech-pill">AEM 6.5 / AEMaaCS</span><span class="tech-pill">Groq · Claude · IBM ICA</span><span class="tech-pill">Figma API</span><span class="tech-pill">RAG</span><span class="tech-pill">Maven</span></div>
             <div class="proj-desc"><ul>
-                <li>Self-initiated AI-powered OSGi bundle, built during bench time, that turns natural-language prompts or Figma URLs into production-ready AEM components, dialogs, OSGi services, editable templates & Content Fragments</li>
+                <li>Self-initiated AI-powered OSGi bundle, built during bench time, that turns natural-language prompts or Figma URLs into AEM component scaffolds, dialogs, OSGi services, editable templates & Content Fragments</li>
                 <li>4-provider LLM router (Groq, Claude, IBM Sidekick, IBM ICA gateway) with a multi-task orchestration engine that plans and generates multiple related artifacts in a single pass</li>
                 <li>RAG-based Content Fragment reuse engine that retrieves and adapts existing fragments instead of regenerating from scratch, plus a Figma-to-AEM design pipeline that parses design trees and exports frame images for vision-based generation</li>
                 <li>Standalone AutoBuild system that triggers Maven builds automatically after each generation, with filesystem-based project config persistence and a PackageResolver for dynamic sub-package resolution</li>
                 <li>Exposed through custom AEM servlet endpoints with CSRF protection, plus dedicated AEM UI pages for project configuration and generation control</li>
             </ul></div>
-            <a href="https://github.com/HV66/aem-ai-generator" class="proj-link" target="_blank">View on GitHub →</a>
+            <a href="https://github.com/HV66/aem-ai-generator" class="proj-link" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
         </div>
 
-        <div class="project-card">
+        <div class="project-card" data-category="quantum ai">
             <div class="proj-top"><div class="proj-title">Quantum ML on MNIST</div><div class="proj-date">Dec 2024</div></div>
             <div class="proj-tech"><span class="tech-pill">Qiskit</span><span class="tech-pill">TensorFlow</span><span class="tech-pill">HQNN</span><span class="tech-pill">CNN</span><span class="tech-pill">Python</span></div>
             <div class="proj-desc"><ul>
                 <li>Hybrid quantum-classical models: CNN, HQNN Parallel, HQNN Quanvolution</li>
-                <li><strong style="color:var(--cyan)">99.71% accuracy</strong> with HQNN Parallel (372,234 parameters)</li>
+                <li>Compared classical CNN and hybrid quantum-classical architectures, including a 372,234-parameter HQNN Parallel configuration.</li>
                 <li>Evaluated using precision, recall, F1-score and confusion matrices</li>
                 <li>Optimized model complexity and quantum circuit training time</li>
             </ul></div>
-            <a href="https://github.com/HV66/quantum-ml-mnist" class="proj-link" target="_blank">View on GitHub →</a>
+            <a href="https://github.com/HV66/Image-Classification-of-MNIST-dataset-using-QML" class="proj-link" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
         </div>
 
-        <div class="project-card">
+        <div class="project-card" data-category="quantum engineering">
             <div class="proj-top"><div class="proj-title">QKD Simulator</div><div class="proj-date">May 2025</div></div>
             <div class="proj-tech"><span class="tech-pill">Qiskit</span><span class="tech-pill">Tkinter</span><span class="tech-pill">BB84</span><span class="tech-pill">E91</span><span class="tech-pill">QTRNG</span><span class="tech-pill">Fernet</span><span class="tech-pill">ThingSpeak</span></div>
             <div class="proj-desc"><ul>
-                <li>Quantum Key Distribution simulator for BB84, E91, and QTRNG protocols</li>
-                <li>Secure key generation using superposition & entanglement quantum circuits</li>
+                <li>Simulated BB84 and E91 quantum key distribution, with a quantum random-number generation module</li>
+                <li>Explored key generation and eavesdropping detection using superposition and entanglement circuits</li>
                 <li>Quantum MFA with Fernet-based encryption for USB key storage</li>
                 <li>Real-time ThingSpeak cloud monitoring via REST APIs</li>
             </ul></div>
         </div>
 
-        <div class="project-card">
+        <div class="project-card" data-category="ai">
             <div class="proj-top"><div class="proj-title">Earthquake Risk Prediction</div><div class="proj-date">Apr 2024</div></div>
             <div class="proj-tech"><span class="tech-pill">Python</span><span class="tech-pill">Scikit-learn</span><span class="tech-pill">Naïve Bayes</span><span class="tech-pill">Random Forest</span><span class="tech-pill">Pandas</span></div>
             <div class="proj-desc"><ul>
@@ -432,18 +528,18 @@
                 <li>Random Forest regression: MSE 0.1556, R² 0.143</li>
                 <li>Data cleaning, feature engineering, and evaluation via F1-score & confusion matrix</li>
             </ul></div>
-            <a href="https://github.com/HV66/earthquake-risk-prediction" class="proj-link" target="_blank">View on GitHub →</a>
+            <a href="https://github.com/HV66/Earthquake-Risk-Prediction" class="proj-link" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
         </div>
 
-        <div class="project-card">
+        <div class="project-card" data-category="engineering">
             <div class="proj-top"><div class="proj-title">IoT Object Sorting System</div><div class="proj-date">Apr 2024</div></div>
             <div class="proj-tech"><span class="tech-pill">ESP32</span><span class="tech-pill">C/C++</span><span class="tech-pill">TCS3200</span><span class="tech-pill">Arduino IDE</span><span class="tech-pill">ThingSpeak</span></div>
             <div class="proj-desc"><ul>
                 <li>Real-time color-based sorting with ESP32 + TCS3200 sensor + servo motors</li>
                 <li>Cloud dashboard on ThingSpeak via HTTP for live monitoring</li>
-                <li>Led end-to-end: software design, hardware interfacing, and cloud integration</li>
+                <li>Led software design, hardware interfacing, and cloud integration</li>
             </ul></div>
-            <a href="https://github.com/HV66/iot-object-sorting" class="proj-link" target="_blank">View on GitHub →</a>
+            <a href="https://github.com/HV66/Object-Sorting-System" class="proj-link" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
         </div>
 
     </div>
@@ -451,20 +547,20 @@
 
 
 <!-- PUBLICATIONS -->
-<div class="section-wrap fade-in" id="publications">
-    <div class="section-head"><span class="section-num">05.</span><h2 class="section-title">Publications</h2><div class="section-line"></div></div>
+<div class="section-wrap" id="publications">
+    <div class="section-head"><h2 class="section-title">Publications</h2><div class="section-line"></div></div>
     <div class="pub-card">
         <div class="pub-top">
             <div class="pub-title">Quantum Rotational Entropy Model for Reliable Authentication Systems</div>
             <div class="pub-venue-badge">📄 IEEE Conference Publication</div>
         </div>
         <div class="pub-meta">
-            <div class="pub-meta-item">👤 Author: <span>Harsha Vardhan Mitta</span></div>
-            <div class="pub-meta-item">🏛 Venue: <span>IEEE Xplore</span></div>
-            <div class="pub-meta-item">📅 Year: <span>2026</span></div>
+            <div class="pub-meta-item">Author: <span>Harsha Vardhan Mitta</span> · Co-authors: <span>Gururaja T.S., Harikaran S., Padmapriya Pravinkumar</span></div>
+            <div class="pub-meta-item">Venue: <span>IEEE CINE 2026</span></div>
+            <div class="pub-meta-item">DOI: <span>10.1109/CINE68769.2026.11502992</span></div>
         </div>
         <p class="pub-abstract">
-            Proposes a novel quantum authentication framework leveraging rotational entropy principles to enhance the reliability and security of authentication systems. The model exploits quantum mechanical properties — including superposition and entanglement — to construct entropy-based authentication tokens that are computationally infeasible to forge under classical or quantum adversarial conditions.
+            Explores quantum rotational entropy models for authentication, alongside quantum random-number generation and key-distribution approaches. The research focuses on the design and evaluation of quantum security mechanisms and their reliability.
         </p>
         <div class="pub-tags">
             <span class="pub-tag">Quantum Cryptography</span>
@@ -474,72 +570,49 @@
             <span class="pub-tag">Qiskit</span>
             <span class="pub-tag">IEEE</span>
         </div>
-        <a href="https://ieeexplore.ieee.org/document/11502992" target="_blank" class="pub-link">View on IEEE Xplore ↗</a>
+        <a href="https://doi.org/10.1109/CINE68769.2026.11502992" target="_blank" rel="noopener noreferrer" class="pub-link">View on IEEE Xplore ↗</a>
     </div>
 </div>
 
 <!-- CERTIFICATIONS -->
-<div class="section-wrap fade-in" id="certifications">
-    <div class="section-head">
-        <span class="section-num">06.</span>
-        <h2 class="section-title">Certifications</h2>
-        <div class="section-line"></div>
-    </div>
-    <div class="cert-grid">
-        <div class="cert-group">
-            <h3>Foundational & Cloud <span class="cert-count">6</span></h3>
-            <div class="cert-list">
-                <div class="cert-item">Claude Certified Associate - Foundations — Anthropic</div>
-                <div class="cert-item">AWS Certified Cloud Practitioner — AWS</div>
-                <div class="cert-item">IBM Generative & Agentic AI Foundation — 2026</div>
-                <div class="cert-item">AI Fundamentals — IBM SkillsBuild</div>
-                <div class="cert-item">Python 101 for Data Science — IBM CognitiveClass</div>
-                <div class="cert-item">What is Generative AI — LinkedIn Learning</div>
-            </div>
-        </div>
-        <div class="cert-group">
-            <h3>IBM Enterprise & Hackathons <span class="cert-count">5</span></h3>
-            <div class="cert-list">
-                <div class="cert-item">2026 IBMer watsonx Challenge — IBM</div>
-                <div class="cert-item">Bobathon Innovator — IBM</div>
-                <div class="cert-item">IBM Bob Intermediate — IBM</div>
-                <div class="cert-item">Adobe Certified Professional — AEM Developer</div>
-                <div class="cert-item">Enterprise Design Thinking Practitioner — IBM</div>
-            </div>
-        </div>
-        <div class="cert-group">
-            <h3>IBM RAG & Agentic AI Certificate <span class="cert-count">8</span></h3>
-            <div class="cert-list">
-                <div class="cert-item cert-item-main">🏅 IBM RAG & Agentic AI Professional Certificate — IBM/Coursera</div>
-                <div class="cert-sub-label">Specialization courses</div>
-                <div class="cert-item">Develop Generative AI Applications: Get Started — Coursera</div>
-                <div class="cert-item">Fundamentals of Building AI Agents — Coursera</div>
-                <div class="cert-item">Advanced RAG with Vector Databases and Retrievers — Coursera</div>
-                <div class="cert-item">Agentic AI with LangChain and LangGraph — Coursera</div>
-                <div class="cert-item">Agentic AI with LangGraph, CrewAI, AutoGen and BeeAI — Coursera</div>
-                <div class="cert-item">Build Multimodal Generative AI Applications — Coursera</div>
-                <div class="cert-item">Build RAG Applications: Get Started — Coursera</div>
-            </div>
-        </div>
-        <div class="cert-group">
-            <h3>WISER Quantum Program <span class="cert-count">7</span></h3>
-            <div class="cert-list">
-                <div class="cert-item">Quantum Computing & Programming (QBronze) — QWorld & WISER 2025</div>
-                <div class="cert-item">Quantum Algorithms for Portfolio Optimization — Vanguard & WISER</div>
-                <div class="cert-item">Quantum Algorithms for Nonlinear Problems (Module 5) — WISER</div>
-                <div class="cert-item">Quantum Algorithms for PDEs (Module 2) — WISER</div>
-                <div class="cert-item">LCU Challenge Certificate — PennyLane & WISER</div>
-                <div class="cert-item">Trotterization Challenge Certificate — PennyLane & WISER</div>
-                <div class="cert-item">Quantum Enigmas — IBM SkillsBuild</div>
-            </div>
-        </div>
-    </div>
+<div class="section-wrap" id="certifications">
+    <div class="section-head"><h2 class="section-title">Certifications &amp; Learning</h2><div class="section-line"></div></div>
+    <div class="credential-summary"><div><strong>27</strong><span>identified credentials</span></div><div><strong>26</strong><span>public Credly badges</span></div><div><strong>24</strong><span>earned since joining IBM</span></div><a class="btn btn-secondary" href="https://www.credly.com/users/6f8ae1ff-9ea5-4db0-95cc-854ec5345c2c" target="_blank" rel="noopener noreferrer">View Credly wallet ↗</a></div>
+    <p class="section-intro">Selected credentials across quantum computing, AI, cloud and enterprise engineering. Each available verification link opens the original issuer credential.</p>
+    <div class="credential-section"><h3>Quantum computing &amp; security</h3><div class="credential-grid"><article class="credential-card"><img src="https://images.credly.com/images/6e3eb1aa-7ed9-40f5-b16e-bab6bc566be4/BadgeEmblem_QuantumEnigmas.png" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>Quantum Enigmas</h4><p>IBM SkillsBuild · Sep 2025</p><a href="https://www.credly.com/badges/f30f4523-76ac-4fcc-b246-7ccdf56bdfe5" target="_blank" rel="noopener noreferrer" aria-label="Verify Quantum Enigmas on Credly">Verify credential ↗</a></div></article>
+<article class="credential-card"><img src="https://images.credly.com/images/53629652-f0f2-4bc8-abfd-444c366d3cf6/image.png" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>Practical Introduction to Quantum-Safe Cryptography</h4><p>IBM · Dec 2025</p><a href="https://www.credly.com/badges/f7cf5762-6634-4404-9b2f-8a2ffd3beea5" target="_blank" rel="noopener noreferrer" aria-label="Verify Practical Introduction to Quantum-Safe Cryptography on Credly">Verify credential ↗</a></div></article>
+<article class="credential-card"><img src="https://images.credly.com/images/4e44c52a-4715-43bc-b448-ba7944e59354/69e9d38fbecc0c6c0c5df4c3.png" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>IBM Quantum-Safe Conversations</h4><p>IBM · Apr 2026</p><a href="https://www.credly.com/badges/14fb6158-819d-4bbf-88bd-21a885f544eb" target="_blank" rel="noopener noreferrer" aria-label="Verify IBM Quantum-Safe Conversations on Credly">Verify credential ↗</a></div></article></div></div>
+    <div class="credential-section"><h3>Artificial intelligence &amp; agentic systems</h3><div class="credential-grid"><article class="credential-card"><img src="https://images.credly.com/images/b2a81c72-1b87-403e-8357-e33bc87b496b/IBM_20RAG_20and_20Agentic_20AI_20Professional_20Certificate.png" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>IBM RAG and Agentic AI Professional Certificate</h4><p>Coursera / IBM · Jan 2026</p><a href="https://www.credly.com/badges/79860250-7b4c-4fb8-b82a-214f618650db" target="_blank" rel="noopener noreferrer" aria-label="Verify IBM RAG and Agentic AI Professional Certificate on Credly">Verify credential ↗</a></div></article>
+<article class="credential-card"><img src="https://images.credly.com/images/f2040db3-3904-4240-8966-e87b1510bea0/blob" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>Claude Certified Architect – Foundations</h4><p>Anthropic · Sep 2026</p><a href="https://www.credly.com/badges/1032fa48-9585-4a97-99a0-88b31e92e8c7" target="_blank" rel="noopener noreferrer" aria-label="Verify Claude Certified Architect – Foundations on Credly">Verify credential ↗</a></div></article>
+<article class="credential-card"><img src="https://images.credly.com/images/f101c6ac-8a2d-4220-b381-70e3e6c364e3/blob" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>Claude Certified Developer – Foundations</h4><p>Anthropic · Sep 2026</p><a href="https://www.credly.com/badges/743fc044-edfa-4a75-8fd4-6948e078fe00" target="_blank" rel="noopener noreferrer" aria-label="Verify Claude Certified Developer – Foundations on Credly">Verify credential ↗</a></div></article>
+<article class="credential-card"><img src="https://images.credly.com/images/a6387cbd-5ac1-4894-833a-da2cbc28587e/blob" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>Claude Certified Associate – Foundations</h4><p>Anthropic · Aug 2026</p><a href="https://www.credly.com/badges/063f1ebe-6a3d-41cd-acb3-40fb721381b6" target="_blank" rel="noopener noreferrer" aria-label="Verify Claude Certified Associate – Foundations on Credly">Verify credential ↗</a></div></article>
+<article class="credential-card"><img src="https://images.credly.com/images/95ae9d80-bc45-40fa-84a1-45cba63bd44b/IBM-Generative-and-Agentic-AI-Foundation.png" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>IBM Generative &amp; Agentic AI Foundation</h4><p>IBM · Jan 2026</p><a href="https://www.credly.com/badges/499e455c-641c-433a-b891-e08056806a06" target="_blank" rel="noopener noreferrer" aria-label="Verify IBM Generative &amp; Agentic AI Foundation on Credly">Verify credential ↗</a></div></article>
+<article class="credential-card"><img src="https://images.credly.com/images/82b908e1-fdcd-4785-9d32-97f11ccbcf08/image.png" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>Artificial Intelligence Fundamentals</h4><p>IBM SkillsBuild · Sep 2025</p><a href="https://www.credly.com/badges/f59b0eac-441c-4e63-a115-ba957cdf1b13" target="_blank" rel="noopener noreferrer" aria-label="Verify Artificial Intelligence Fundamentals on Credly">Verify credential ↗</a></div></article></div></div>
+    <div class="credential-section"><h3>Software engineering &amp; cloud</h3><div class="credential-grid"><article class="credential-card"><img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>AWS Certified Cloud Practitioner</h4><p>AWS · Jun 2026</p><a href="https://www.credly.com/badges/d0743191-b8fb-4c97-a64b-33b5701c80c0" target="_blank" rel="noopener noreferrer" aria-label="Verify AWS Certified Cloud Practitioner on Credly">Verify credential ↗</a></div></article>
+<article class="credential-card"><div class="credential-placeholder" aria-hidden="true">AEM</div><div class="credential-body"><h4>Adobe Certified Professional – AEM Developer</h4><p>Adobe · Mar 2026</p><span class="credential-note">IBM Learning · public verification link unavailable</span></div></article>
+<article class="credential-card"><img src="https://images.credly.com/images/11738ad9-7dc0-45c1-ada0-918730663c1e/IBM-DevSecOps-Explorer---Security-and-Automation-for-DevOps.png" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>IBM DevSecOps Explorer – Security &amp; Automation for DevOps</h4><p>IBM · Oct 2026</p><a href="https://www.credly.com/badges/63ef0027-7758-40b1-8a4b-a7d7ee923342" target="_blank" rel="noopener noreferrer" aria-label="Verify IBM DevSecOps Explorer – Security &amp; Automation for DevOps on Credly">Verify credential ↗</a></div></article>
+<article class="credential-card"><img src="https://images.credly.com/images/b40db465-587f-45eb-a854-af8630a630e7/blob" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>Python for Data Science</h4><p>IBM · Jul 2025</p><a href="https://www.credly.com/badges/789cb2c6-46b2-403a-99db-d9ec18f69fea" target="_blank" rel="noopener noreferrer" aria-label="Verify Python for Data Science on Credly">Verify credential ↗</a></div></article></div></div>
+    <div class="credential-section"><h3>IBM innovation &amp; professional development</h3><div class="credential-grid"><article class="credential-card"><img src="https://images.credly.com/images/703c1e3c-800f-4050-b9c0-d6d259e3b187/2026-IBMer-watsonx-Challenge.png" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>2026 IBMer watsonx Challenge</h4><p>IBM · Jul 2026</p><a href="https://www.credly.com/badges/931f722f-761c-44a7-86cd-e6b0c8bdb455" target="_blank" rel="noopener noreferrer" aria-label="Verify 2026 IBMer watsonx Challenge on Credly">Verify credential ↗</a></div></article>
+<article class="credential-card"><img src="https://images.credly.com/images/07e82b6c-689d-4cb6-8b0e-25b81dc989f8/Bobathon-innovator-badge-v2.png" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>Bobathon Innovator</h4><p>IBM · May 2026</p><a href="https://www.credly.com/badges/9f46426d-a0a3-4c73-8600-81fca160c8ea" target="_blank" rel="noopener noreferrer" aria-label="Verify Bobathon Innovator on Credly">Verify credential ↗</a></div></article>
+<article class="credential-card"><img src="https://images.credly.com/images/df4fe6f4-2060-45d4-9a09-160688785dbc/IBM_Bob_TS_Intermediate.png" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>IBM Bob Intermediate</h4><p>IBM · Jul 2026</p><a href="https://www.credly.com/badges/e5ab2be8-da83-4722-a4e5-8155798e20c5" target="_blank" rel="noopener noreferrer" aria-label="Verify IBM Bob Intermediate on Credly">Verify credential ↗</a></div></article>
+<article class="credential-card"><img src="https://images.credly.com/images/fb718a87-6d0d-4a6d-8068-677f1bec78f2/IBM_Garage_Essentials.png" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>IBM Garage Essentials</h4><p>IBM · Dec 2025</p><a href="https://www.credly.com/badges/58e2edc9-0682-4e75-a9d2-c8d19bcd8bc6" target="_blank" rel="noopener noreferrer" aria-label="Verify IBM Garage Essentials on Credly">Verify credential ↗</a></div></article>
+<article class="credential-card"><img src="https://images.credly.com/images/520b12b6-dac0-4731-a4f6-e41427201422/BadgeEmblem_EnterpriseDesignThinkingPractitioner.png" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>Enterprise Design Thinking Practitioner</h4><p>IBM SkillsBuild · Dec 2025</p><a href="https://www.credly.com/badges/a8fd97a0-9674-4319-a5f2-b762f5efd7a3" target="_blank" rel="noopener noreferrer" aria-label="Verify Enterprise Design Thinking Practitioner on Credly">Verify credential ↗</a></div></article>
+<article class="credential-card"><img src="https://images.credly.com/images/22e91e15-e4bc-4acf-9dd4-72c5e27ed3e7/69eb775cc80a2549e6edea71.png" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>IBM Growth Behaviors</h4><p>IBM · Dec 2026</p><a href="https://www.credly.com/badges/bdab9498-ada4-4bb5-a99f-7f459130f730" target="_blank" rel="noopener noreferrer" aria-label="Verify IBM Growth Behaviors on Credly">Verify credential ↗</a></div></article></div></div>
+    <details class="credential-details"><summary>Additional Coursera courses <span>8</span></summary><div class="credential-grid"><article class="credential-card"><img src="https://images.credly.com/images/8cbb40df-9f7c-46ee-8ff6-3fbefdd7681f/Agentic_20AI_20with_20LangChain_20and_20LangGraph.png" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>Agentic AI with LangChain and LangGraph</h4><p>Coursera · Jan 2026</p><a href="https://www.credly.com/badges/a0092622-7926-4a57-9f0e-133dd7905dc1" target="_blank" rel="noopener noreferrer" aria-label="Verify Agentic AI with LangChain and LangGraph on Credly">Verify credential ↗</a></div></article>
+<article class="credential-card"><img src="https://images.credly.com/images/adad564e-cd68-4b33-9a96-cbd3a61487b0/Agentic_20AI_20with_20LangGraph_20CrewAI_20AutoGen_20and_20BeeAI.png" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>Agentic AI with LangGraph, CrewAI, AutoGen and BeeAI</h4><p>Coursera · Jan 2026</p><a href="https://www.credly.com/badges/8c57413f-81bd-4a6a-a27b-b924770c1dd5" target="_blank" rel="noopener noreferrer" aria-label="Verify Agentic AI with LangGraph, CrewAI, AutoGen and BeeAI on Credly">Verify credential ↗</a></div></article>
+<article class="credential-card"><img src="https://images.credly.com/images/f77f3eed-b70b-485e-87e0-2ac9038b8f77/Advanced_20RAG_20with_20Vector_20Databases_20and_20Retrievers.png" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>Advanced RAG with Vector Databases and Retrievers</h4><p>Coursera · Jan 2026</p><a href="https://www.credly.com/badges/da226306-40b5-4d36-aa05-640b9111d446" target="_blank" rel="noopener noreferrer" aria-label="Verify Advanced RAG with Vector Databases and Retrievers on Credly">Verify credential ↗</a></div></article>
+<article class="credential-card"><img src="https://images.credly.com/images/e2076ee2-49ca-45b1-8e6e-df42f0bb956a/Vector_20Databases_20for_20RAG.png" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>Vector Databases for RAG: An Introduction</h4><p>Coursera · Jan 2026</p><a href="https://www.credly.com/badges/1c06c9bf-bebd-4117-b0cb-4717e6f4dc72" target="_blank" rel="noopener noreferrer" aria-label="Verify Vector Databases for RAG: An Introduction on Credly">Verify credential ↗</a></div></article>
+<article class="credential-card"><img src="https://images.credly.com/images/9efdab6e-3095-4e52-a2ef-354d9b90b100/Fundamentals_20of_20Building_20AI_20Agents.png" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>Fundamentals of Building AI Agents</h4><p>Coursera · Jan 2026</p><a href="https://www.credly.com/badges/79c5dc2a-8618-4bfa-93e4-535acedeff00" target="_blank" rel="noopener noreferrer" aria-label="Verify Fundamentals of Building AI Agents on Credly">Verify credential ↗</a></div></article>
+<article class="credential-card"><img src="https://images.credly.com/images/5f826bbb-5028-4ed0-aa9b-f5d402f96a0b/Coursera_20Build_20RAG_20Applications_20Get_20Started.png" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>Build RAG Applications: Get Started</h4><p>Coursera · Jan 2026</p><a href="https://www.credly.com/badges/0f5fd54b-47b5-4073-8ed0-13e839c8bfd7" target="_blank" rel="noopener noreferrer" aria-label="Verify Build RAG Applications: Get Started on Credly">Verify credential ↗</a></div></article>
+<article class="credential-card"><img src="https://images.credly.com/images/b9a7470d-7e29-49f8-a4f7-4aeb93f5dc8c/Coursera_20Build_20Multimodal_20Generative_20AI_20Appl.png" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>Build Multimodal Generative AI Applications</h4><p>Coursera · Jan 2026</p><a href="https://www.credly.com/badges/ae05b332-86b6-4b26-b990-a5e63747b56d" target="_blank" rel="noopener noreferrer" aria-label="Verify Build Multimodal Generative AI Applications on Credly">Verify credential ↗</a></div></article>
+<article class="credential-card"><img src="https://images.credly.com/images/6dff9a88-0130-483b-861e-c6de13851780/Coursera_20Develop_20Gen_20AI_20Applications_20Get_20Started.png" width="72" height="72" alt="" loading="lazy" decoding="async"><div class="credential-body"><h4>Develop Generative AI Applications: Get Started</h4><p>Coursera · Jan 2026</p><a href="https://www.credly.com/badges/3391a7fe-5e84-4d3f-90c3-fce815116ea2" target="_blank" rel="noopener noreferrer" aria-label="Verify Develop Generative AI Applications: Get Started on Credly">Verify credential ↗</a></div></article></div></details>
+    <details class="credential-details"><summary>Additional quantum learning outside Credly</summary><ul class="learning-list"><li>Quantum Computing &amp; Programming (QBronze) — QWorld &amp; WISER</li><li>Quantum Algorithms for Portfolio Optimization — Vanguard &amp; WISER</li><li>Quantum Algorithms for Nonlinear Problems (Module 5) — WISER</li><li>Quantum Algorithms for PDEs (Module 2) — WISER</li><li>LCU Challenge Certificate — PennyLane &amp; WISER</li><li>Trotterization Challenge Certificate — PennyLane &amp; WISER</li></ul><p class="credential-note">Additional learning not included in the 27-credential tally; public verification links unavailable.</p></details>
 </div>
 
 <!-- EDUCATION -->
-<div class="section-wrap fade-in" id="education">
+<div class="section-wrap" id="education">
     <div class="section-head">
-        <span class="section-num">07.</span>
+        
         <h2 class="section-title">Education</h2>
         <div class="section-line"></div>
     </div>
@@ -563,9 +636,9 @@
 </div>
 
 <!-- LEADERSHIP -->
-<div class="section-wrap fade-in" id="leadership">
+<div class="section-wrap" id="leadership">
     <div class="section-head">
-        <span class="section-num">08.</span>
+        
         <h2 class="section-title">Leadership</h2>
         <div class="section-line"></div>
     </div>
@@ -585,15 +658,15 @@
 </div>
 
 <!-- CONTACT -->
-<div class="section-wrap fade-in" id="contact">
+<div class="section-wrap" id="contact">
     <div class="section-head">
-        <span class="section-num">09.</span>
+        
         <h2 class="section-title">Get In Touch</h2>
         <div class="section-line"></div>
     </div>
     <div class="contact-grid">
         <div>
-            <p class="contact-intro">I'm open to interesting opportunities, collaborations on AI/AEM projects, or just a conversation about quantum computing. Drop me a message!</p>
+            <p class="contact-intro">I enjoy collaborating on quantum software, agentic AI and enterprise engineering problems. Connect with me to discuss research, technical projects or knowledge sharing.</p>
             <div class="contact-links">
                 <a href="mailto:harshavardhan.mitta27@gmail.com" class="contact-link">
                     <div class="contact-link-icon">✉️</div>
@@ -607,15 +680,15 @@
                     <div class="contact-link-icon">📱</div>
                     <div class="contact-link-text"><strong>Phone</strong>+91 86399 88968</div>
                 </a>
-                <a href="https://www.linkedin.com/in/harsha-vardhan-mitta/" target="_blank" class="contact-link">
+                <a href="https://www.linkedin.com/in/harsha-vardhan-mitta/" target="_blank" rel="noopener noreferrer" class="contact-link">
                     <div class="contact-link-icon">💼</div>
                     <div class="contact-link-text"><strong>LinkedIn</strong>harsha-vardhan-mitta</div>
                 </a>
-                <a href="https://github.com/HV66" target="_blank" class="contact-link">
+                <a href="https://github.com/HV66" target="_blank" rel="noopener noreferrer" class="contact-link">
                     <div class="contact-link-icon">🐙</div>
                     <div class="contact-link-text"><strong>GitHub</strong>github.com/HV66</div>
                 </a>
-                <a href="https://leetcode.com/u/HV66/" target="_blank" class="contact-link">
+                <a href="https://leetcode.com/u/HV66/" target="_blank" rel="noopener noreferrer" class="contact-link">
                     <div class="contact-link-icon">💻</div>
                     <div class="contact-link-text"><strong>LeetCode</strong>leetcode.com/u/HV66</div>
                 </a>
@@ -623,77 +696,57 @@
         </div>
         <div class="contact-form-box">
             <h3>Send a Message</h3>
-            <div class="form-success" id="formSuccess">✅ Message sent! I'll get back to you soon.</div>
-            <div class="form-error" id="formError" style="display:none;background:rgba(255,50,50,.08);border:1px solid rgba(255,50,50,.3);color:#ff6b6b;padding:1rem 1.2rem;border-radius:8px;margin-bottom:1rem;font-size:.92rem;text-align:center">❌ Something went wrong. Please try again.</div>
+            <div class="form-success" id="formSuccess" role="status" aria-live="polite">✅ Message sent! I'll get back to you soon.</div>
+            <div class="form-error" id="formError" role="alert" style="display:none;background:rgba(255,50,50,.08);border:1px solid rgba(255,50,50,.3);color:#ff6b6b;padding:1rem 1.2rem;border-radius:8px;margin-bottom:1rem;font-size:.92rem;text-align:center">❌ Something went wrong. Please try again.</div>
             <div class="form-group">
-                <label>Name</label>
-                <input type="text" id="fname" placeholder="Your name">
+                <label for="fname">Name</label>
+                <input type="text" id="fname" autocomplete="name" required placeholder="Your name">
             </div>
             <div class="form-group">
-                <label>Email</label>
-                <input type="email" id="femail" placeholder="your@email.com">
+                <label for="femail">Email</label>
+                <input type="email" id="femail" autocomplete="email" required placeholder="your@email.com">
             </div>
             <div class="form-group">
-                <label>Message</label>
-                <textarea id="fmsg" placeholder="What's on your mind?"></textarea>
+                <label for="fmsg">Message</label>
+                <textarea id="fmsg" required placeholder="What's on your mind?"></textarea>
             </div>
-            <button class="btn btn-primary" id="submitBtn" style="width:100%;justify-content:center" onclick="submitForm()">Send Message ✉</button>
+            <button type="button" class="btn btn-primary" id="submitBtn" style="width:100%;justify-content:center" onclick="submitForm()">Send Message ✉</button>
         </div>
     </div>
 </div>
 
+</main>
+
 <!-- FOOTER -->
 <footer>
     <div class="footer-inner">
-        <div class="footer-text">Built by <span>Harsha Vardhan Mitta</span> · <span>&lt;HVM /&gt;</span> · 2025</div>
+        <div class="footer-text">Built by <span>Harsha Vardhan Mitta</span> · <span>&lt;HVM /&gt;</span> · <span id="copyright-year">2026</span></div>
         <div class="footer-socials">
-            <a href="https://github.com/HV66" target="_blank" class="footer-social" title="GitHub">🐙</a>
-            <a href="https://www.linkedin.com/in/harsha-vardhan-mitta/" target="_blank" class="footer-social" title="LinkedIn">💼</a>
-            <a href="https://ieeexplore.ieee.org/document/11502992" target="_blank" class="footer-social" title="IEEE Paper">📄</a>
+            <a href="https://github.com/HV66" target="_blank" rel="noopener noreferrer" class="footer-social" title="GitHub">🐙</a>
+            <a href="https://www.linkedin.com/in/harsha-vardhan-mitta/" target="_blank" rel="noopener noreferrer" class="footer-social" title="LinkedIn">💼</a>
+            <a href="https://ieeexplore.ieee.org/document/11502992" target="_blank" rel="noopener noreferrer" class="footer-social" title="IEEE Paper">📄</a>
             <a href="mailto:harshavardhan.mitta27@gmail.com" class="footer-social" title="Email">✉️</a>
         </div>
     </div>
 </footer>
 
-<button id="scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<button id="scroll-top" type="button" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})">↑</button>
 
 <script>
-// ── CUSTOM CURSOR ──
-const cursor = document.getElementById('cursor');
-const cursorRing = document.getElementById('cursor-ring');
-let mx=0,my=0,rx=0,ry=0;
-document.addEventListener('mousemove',e=>{
-    mx=e.clientX; my=e.clientY;
-    cursor.style.left=mx+'px'; cursor.style.top=my+'px';
-});
-function animRing(){
-    rx+=(mx-rx)*.13; ry+=(my-ry)*.13;
-    cursorRing.style.left=rx+'px'; cursorRing.style.top=ry+'px';
-    requestAnimationFrame(animRing);
+// Navigation and project filters
+const ham=document.getElementById('hamburger');
+const navLinks=document.getElementById('navLinks');
+function closeNav(){ham.classList.remove('active');navLinks.classList.remove('active');ham.setAttribute('aria-expanded','false');ham.setAttribute('aria-label','Open navigation')}
+ham.addEventListener('click',()=>{const open=ham.classList.toggle('active');navLinks.classList.toggle('active',open);ham.setAttribute('aria-expanded',String(open));ham.setAttribute('aria-label',open?'Close navigation':'Open navigation')});
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeNav));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeNav()});
+function filterProjects(filter){
+    document.querySelectorAll('.filter-button').forEach(button=>{const active=button.dataset.filter===filter;button.classList.toggle('active',active);button.setAttribute('aria-pressed',String(active))});
+    document.querySelectorAll('.project-card').forEach(card=>card.hidden=filter!=='all'&&!card.dataset.category.split(' ').includes(filter));
 }
-animRing();
-document.querySelectorAll('a,button,.skill-tag,.project-card,.cert-item').forEach(el=>{
-    el.addEventListener('mouseenter',()=>{cursor.style.width='16px';cursor.style.height='16px';cursorRing.style.width='50px';cursorRing.style.height='50px'});
-    el.addEventListener('mouseleave',()=>{cursor.style.width='10px';cursor.style.height='10px';cursorRing.style.width='36px';cursorRing.style.height='36px'});
-});
-
-// ── HAMBURGER ──
-const ham = document.getElementById('hamburger');
-const navLinks = document.getElementById('navLinks');
-ham.addEventListener('click',()=>{ham.classList.toggle('active');navLinks.classList.toggle('active')});
-navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{ham.classList.remove('active');navLinks.classList.remove('active')}));
-
-// ── TYPEWRITER ──
-const roles=['Application Developer @ IBM','AEM Developer','AI/ML Engineer','Quantum Computing Researcher','IEEE Published Researcher'];
-let ri=0,ci=0,deleting=false;
-const tw=document.getElementById('typewriter');
-function type(){
-    const cur=roles[ri];
-    if(!deleting){tw.textContent=cur.slice(0,++ci);if(ci===cur.length){deleting=true;setTimeout(type,1800);return}}
-    else{tw.textContent=cur.slice(0,--ci);if(ci===0){deleting=false;ri=(ri+1)%roles.length}}
-    setTimeout(type,deleting?55:95);
-}
-type();
+document.querySelectorAll('.filter-button').forEach(button=>button.addEventListener('click',()=>filterProjects(button.dataset.filter)));
+document.querySelectorAll('.feature-item[href$="-project"]').forEach(link=>link.addEventListener('click',()=>filterProjects('all')));
+document.getElementById('copyright-year').textContent=new Date().getFullYear();
 
 // ── PARTICLES CANVAS ──
 const canvas=document.getElementById('particles-canvas');
@@ -714,13 +767,13 @@ class Particle{
         if(this.y<0||this.y>H)this.vy*=-1;
         if(mouse.x!==null){
             const dx=mouse.x-this.x,dy=mouse.y-this.y,dist=Math.sqrt(dx*dx+dy*dy);
-            if(dist<120){this.vx-=dx/dist*.02;this.vy-=dy/dist*.02}
+            if(dist>0.5&&dist<120){this.vx-=dx/dist*.02;this.vy-=dy/dist*.02}
         }
     }
     draw(){ctx.beginPath();ctx.arc(this.x,this.y,this.r,0,Math.PI*2);ctx.fillStyle=`rgba(0,212,255,${this.alpha})`;ctx.fill()}
 }
 
-const COUNT=Math.min(120,Math.floor(W*H/12000));
+const COUNT=Math.min(70,Math.floor(W*H/18000));
 for(let i=0;i<COUNT;i++)particles.push(new Particle());
 
 function drawLines(){
@@ -752,30 +805,24 @@ function animate(){
     ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
     particles.forEach(p=>{p.update();p.draw()});
     drawLines();
-    requestAnimationFrame(animate);
+    if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&!document.hidden)requestAnimationFrame(animate);
 }
-animate();
+let wasHidden=false;
+if(ctx)animate();
+document.addEventListener("visibilitychange",()=>{if(document.hidden){wasHidden=true}else if(wasHidden&&!matchMedia("(prefers-reduced-motion: reduce)").matches&&ctx){wasHidden=false;requestAnimationFrame(animate)}});
 
-// ── SCROLL ANIMATIONS ──
-const observer=new IntersectionObserver(entries=>{
-    entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')});
-},{threshold:.1});
-document.querySelectorAll('.fade-in').forEach(el=>observer.observe(el));
-
-// ── SCROLL TO TOP ──
+// Scroll to top 
 const scrollBtn=document.getElementById('scroll-top');
-window.addEventListener('scroll',()=>{
-    scrollBtn.classList.toggle('show',window.scrollY>400);
-    // nav shrink
-    document.getElementById('navbar').style.padding=window.scrollY>80?'.7rem 2.5rem':'1.1rem 2.5rem';
-});
+function updateScroll(){scrollBtn.classList.toggle('show',window.scrollY>400)}
+window.addEventListener('scroll',updateScroll,{passive:true});
+updateScroll();
 
 // ── CONTACT FORM (Formspree) ──
 async function submitForm(){
     const n=document.getElementById('fname').value.trim();
     const e=document.getElementById('femail').value.trim();
     const m=document.getElementById('fmsg').value.trim();
-    if(!n||!e||!m){alert('Please fill in all fields.');return}
+    if(!n||!e||!m||!document.getElementById('femail').checkValidity()){const error=document.getElementById('formError');error.textContent='Please enter your name, a valid email address and a message.';error.style.display='block';return}
     const btn=document.getElementById('submitBtn');
     btn.textContent='Sending...';btn.disabled=true;
     document.getElementById('formSuccess').classList.remove('show');
@@ -799,7 +846,7 @@ async function submitForm(){
             setTimeout(()=>document.getElementById('formSuccess').classList.remove('show'),6000);
         } else {
             const errMsg=data.errors?data.errors.map(e=>e.message).join(', '):'Submission failed.';
-            document.getElementById('formError').innerHTML='❌ '+errMsg;
+            document.getElementById('formError').textContent='❌ '+errMsg;
             document.getElementById('formError').style.display='block';
         }
     } catch(err){
